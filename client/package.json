@@ -1,0 +1,59 @@
+{
+  "name": "fullstackew",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@babel/eslint-parser": "^7.26.8",
+    "@babel/plugin-transform-private-property-in-object": "^7.25.9",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@mui/icons-material": "^6.4.2",
+    "@mui/material": "^6.4.11",
+    "axios": "^1.7.9",
+    "bootstrap": "^5.3.3",
+    "express": "^4.21.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.4.0",
+    "react-range-slider-input": "^3.0.7",
+    "react-router-dom": "^7.1.1",
+    "react-scripts": "^5.0.1",
+    "react-slick": "^0.30.3",
+    "swiper": "^11.2.1",
+    "web-vitals": "^4.2.4",
+    "webpack": "^5.98.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/plugin-transform-private-property-in-object": "^7.25.9",
+    "@babel/preset-react": "^7.26.3",
+    "babel-loader": "^10.0.0",
+    "eslint": "^8.57.1",
+    "eslint-config-react-app": "^7.0.1",
+    "eslint-plugin-import": "^2.31.0",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.4",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "rimraf": "^6.0.1",
+    "tailwindcss": "^3.4.17",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^4.15.1"
+  }
+}
